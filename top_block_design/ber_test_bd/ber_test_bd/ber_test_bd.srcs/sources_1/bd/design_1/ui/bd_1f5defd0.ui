@@ -1,0 +1,87 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.722096",
+   "Default View_TopLeft":"-269,590",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port rs232_uart -pg 1 -lvl 7 -x 2240 -y 790 -defaultsOSRD
+preplace port port-id_reset -pg 1 -lvl 0 -x -110 -y 780 -defaultsOSRD
+preplace port port-id_gtrefclk_pad_n_in -pg 1 -lvl 0 -x -110 -y 1050 -defaultsOSRD
+preplace port port-id_gtrefclk_pad_p_in -pg 1 -lvl 0 -x -110 -y 1080 -defaultsOSRD
+preplace port port-id_rxn -pg 1 -lvl 0 -x -110 -y 1140 -defaultsOSRD
+preplace port port-id_rxp -pg 1 -lvl 0 -x -110 -y 1110 -defaultsOSRD
+preplace port port-id_sfp_los -pg 1 -lvl 0 -x -110 -y 1170 -defaultsOSRD
+preplace port port-id_txn -pg 1 -lvl 7 -x 2240 -y 1040 -defaultsOSRD
+preplace port port-id_txp -pg 1 -lvl 7 -x 2240 -y 1010 -defaultsOSRD
+preplace port port-id_sfp_tx_disable -pg 1 -lvl 7 -x 2240 -y 1070 -defaultsOSRD
+preplace port port-id_clk_in_n -pg 1 -lvl 0 -x -110 -y 630 -defaultsOSRD
+preplace port port-id_clk_in_p -pg 1 -lvl 0 -x -110 -y 660 -defaultsOSRD
+preplace inst microblaze_0 -pg 1 -lvl 4 -x 1140 -y 620 -defaultsOSRD
+preplace inst microblaze_0_local_memory -pg 1 -lvl 5 -x 1610 -y 570 -defaultsOSRD
+preplace inst clk_wiz_1 -pg 1 -lvl 2 -x 380 -y 650 -defaultsOSRD
+preplace inst rst_clk_wiz_1_100M -pg 1 -lvl 3 -x 670 -y 630 -defaultsOSRD
+preplace inst xlconstant_0 -pg 1 -lvl 1 -x 100 -y 720 -defaultsOSRD
+preplace inst vio_0 -pg 1 -lvl 4 -x 1140 -y 1050 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 6 -x 2060 -y 940 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 6 -x 2060 -y 1170 -defaultsOSRD
+preplace inst microblaze_0_axi_periph -pg 1 -lvl 5 -x 1610 -y 320 -defaultsOSRD
+preplace inst axi_gpio_1 -pg 1 -lvl 6 -x 2060 -y 450 -defaultsOSRD
+preplace inst bitcount_31_0 -pg 1 -lvl 6 -x 2060 -y 580 -defaultsOSRD
+preplace inst bitcount_63_32 -pg 1 -lvl 6 -x 2060 -y 680 -defaultsOSRD
+preplace inst errcount_31_0 -pg 1 -lvl 6 -x 2060 -y 60 -defaultsOSRD
+preplace inst errcount_47_32 -pg 1 -lvl 6 -x 2060 -y 160 -defaultsOSRD
+preplace inst axi_gpio_2 -pg 1 -lvl 6 -x 2060 -y 290 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 6 -x 2060 -y 800 -defaultsOSRD
+preplace inst xpm_cdc_gen_0 -pg 1 -lvl 4 -x 1140 -y 900 -defaultsOSRD
+preplace inst ber_tester_0 -pg 1 -lvl 5 -x 1610 -y 820 -defaultsOSRD
+preplace netloc ber_tester_0_axi_snap_updated 1 5 1 1790 880n
+preplace netloc ber_tester_0_err_flags_valid_out 1 5 1 1780 900n
+preplace netloc ber_tester_0_gt0_rxusrclk2_out_i 1 3 3 880 700 1400J 650 1820
+preplace netloc ber_tester_0_prbs_active_out 1 5 1 1800 820n
+preplace netloc ber_tester_0_qplllock_out 1 5 1 1810 800n
+preplace netloc ber_tester_0_rx_bit_counter_out 1 5 1 1860 580n
+preplace netloc ber_tester_0_rx_error_counter_out 1 5 1 1840 60n
+preplace netloc ber_tester_0_sfp_tx_disable 1 5 2 1820J 1070 NJ
+preplace netloc ber_tester_0_toggle_gtx 1 3 3 890 710 1430J 660 1770
+preplace netloc ber_tester_0_txn 1 5 2 1830J 1040 NJ
+preplace netloc ber_tester_0_txp 1 5 2 1850J 1020 2210J
+preplace netloc clk_in1_n_0_1 1 0 2 NJ 630 180J
+preplace netloc clk_in1_p_0_1 1 0 2 NJ 660 NJ
+preplace netloc clk_wiz_1_clk_out2 1 2 3 500J 730 850 800 NJ
+preplace netloc clk_wiz_1_locked 1 2 1 N 670
+preplace netloc errcount_31_0_Dout 1 6 1 2210 60n
+preplace netloc errcount_47_32_Dout 1 6 1 2200 160n
+preplace netloc gtrefclk_pad_n_in_0_1 1 0 5 -80J 650 180J 760 NJ 760 NJ 760 NJ
+preplace netloc gtrefclk_pad_p_in_0_1 1 0 5 -70J 780 NJ 780 NJ 780 NJ 780 NJ
+preplace netloc microblaze_0_Clk 1 2 4 490 530 870 530 1420 130 1900
+preplace netloc reset_1 1 0 3 -90J 560 NJ 560 500J
+preplace netloc rst_clk_wiz_1_100M_bus_struct_reset 1 3 2 850 540 1380J
+preplace netloc rst_clk_wiz_1_100M_mb_reset 1 3 1 860 590n
+preplace netloc rst_clk_wiz_1_100M_peripheral_aresetn 1 3 3 840J 520 1380 140 1880
+preplace netloc rxn_0_1 1 0 5 -60J 810 NJ 810 NJ 810 NJ 810 1410J
+preplace netloc rxp_0_1 1 0 5 -50J 820 NJ 820 NJ 820 NJ 820 1390J
+preplace netloc sfp_los_0_1 1 0 6 NJ 1170 NJ 1170 NJ 1170 NJ 1170 1440 1170 NJ
+preplace netloc vio_0_probe_out0 1 4 1 1430J 740n
+preplace netloc xlconcat_0_dout 1 6 1 2200 950n
+preplace netloc xlconstant_0_dout 1 1 1 190J 680n
+preplace netloc xlslice_0_Dout 1 6 1 2210 440n
+preplace netloc xlslice_1_Dout 1 6 1 2200 480n
+preplace netloc xpm_cdc_gen_0_dest_out 1 4 1 N 900
+preplace netloc axi_uartlite_0_UART 1 6 1 NJ 790
+preplace netloc microblaze_0_M_AXI_DP 1 4 1 1400 200n
+preplace netloc microblaze_0_axi_periph_M00_AXI 1 5 1 1890 290n
+preplace netloc microblaze_0_axi_periph_M01_AXI 1 5 1 1860 310n
+preplace netloc microblaze_0_axi_periph_M02_AXI 1 5 1 1770 270n
+preplace netloc microblaze_0_axi_periph_M03_AXI 1 5 1 1870 350n
+preplace netloc microblaze_0_dlmb_1 1 4 1 1390 540n
+preplace netloc microblaze_0_ilmb_1 1 4 1 1410 560n
+levelinfo -pg 1 -110 100 380 670 1140 1610 2060 2240
+pagesize -pg 1 -db -bbox -sgen -280 -20 2380 1280
+"
+}
+{
+   "da_axi4_cnt":"4",
+   "da_board_cnt":"7",
+   "da_mb_cnt":"2"
+}

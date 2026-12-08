@@ -1,0 +1,50 @@
+# Vivado generated directories (any depth)
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+
+# Vivado logs, journals, and temporary/crash files
+*.jou
+*.log
+*.str
+hs_err_*.log
+
+# Optional: uncomment if you prefer regenerating .gen or only tracking .xci/.bd/.xpr
+# *.gen/
+
+# Vitis / SDK / Eclipse build & workspace metadata (adjust if needed)
+.metadata/
+.settings/
+*/Debug/
+*/Release/
+*/export/*/sw/*/Debug/
+*/export/*/sw/*/Release/
+*.ide/
+
+
+cat << 'EOF' >> .gitignore
+
+# Vitis platform, application, and workspace build artifacts
+**/Debug/
+**/Release/
+**/export/
+**/hw/
+**/logs/
+**/tempdsa/
+**/_ide/
+**/Binaries/
+.metadata/
+RemoteSystemsTempFiles/
+.analytics
+IDE.log
+EOF
+
+
+# Windows & editor clutter
+Thumbs.db
+desktop.ini
+*~
+*.swp
